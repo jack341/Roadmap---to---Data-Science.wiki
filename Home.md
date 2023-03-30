@@ -18,3 +18,14 @@ Welcome to the Roadmap---to---Data-Science wiki!
 
 **PYTHON**
 
+### Basic python
+
+Durga sir - [Basic python](https://youtube.com/playlist?list=PLd3UqWTnYXOmzcSdWIh-EggqAtCXvJxzu)
+
+### Intermediate python
+
+Corey Schafer - [Intermediate python](https://youtube.com/playlist?list=PL-osiE80TeTsqhIuOqKhwlXsIBIdSeYtc)
+
+### Advanced python
+
+Durga sir - [Advanced python](https://youtube.com/playlist?list=PLd3UqWTnYXOkzPunQOObl4m_7i6aOIoQD)
