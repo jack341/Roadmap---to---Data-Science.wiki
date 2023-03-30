@@ -1,4 +1,14 @@
-## Welcome to the Roadmap---to---Data-Science wiki!
+## Welcome to the Roadmap---to---Data-Science wiki!🤖
+
+All in one place, the best resources to learn Data Science with comprehensive and detailed roadmaps. Data Science is a vast field and it is very difficult to find the best resources to learn it. This repository is an attempt to solve this problem. It contains the best resources to learn Data Science with comprehensive and detailed roadmaps.
+
+It also contains the best resources to learn Machine Learning, Deep Learning, Data Analysis, Data Visualization, and much more. This repository is a one-stop solution for all your Data Science learning needs.
+
+ It is a continuously evolving repository and I will keep adding more resources to it. If you have any suggestions or want to contribute to this repository, feel free to open an issue or a pull request.
+
+-------------------------------------
+
+ ### I will divide the resources into different levels of learning and will also provide the best resources to learn each topic. The levels of learning are:
 
 *  Python
 
@@ -18,18 +28,18 @@
 
 # PYTHON   🚀
 
-### Basic python
+### Basic python :
 
 Durga sir - [Basic python](https://youtube.com/playlist?list=PLd3UqWTnYXOmzcSdWIh-EggqAtCXvJxzu)
 
 ### Learning Tip 1 💁: 
 If you're are a beginnner and not able to answer interview questions, it's totally ok, you can look upto the solutions and solve similar types of problems on your own to practice those types of questions. You don't need to learn every concept, if you're not able to understand it, just skip it and move on to the next topic and review next day or try to get help from communities such as discord communities.
 
-### Intermediate python
+### Intermediate python :
 
 Corey Schafer - [Intermediate python](https://youtube.com/playlist?list=PL-osiE80TeTsqhIuOqKhwlXsIBIdSeYtc)
 
-### Advanced python
+### Advanced python : 🖥️
 
 Durga sir - [Advanced python](https://youtube.com/playlist?list=PLd3UqWTnYXOkzPunQOObl4m_7i6aOIoQD)
 
@@ -56,16 +66,17 @@ If you're a beginner and learning python, it will require time to reiterate seve
 
 # Frameworks 📚 # 
 
+According to [Harvard business School](https://online.hbs.edu/blog/post/data-science-skills), Data science is the process of deriving meaningful insights from raw data. Data science aims to make sense of the copious amounts of data, also referred to as big data, that today’s organizations maintain.
 
-### Numpy 
+### Numpy :
 
 python Numpy for your grand ma - [Numpy with python](https://www.udemy.com/share/102o0I3@8d-l1wSytIqV5b7HfzYznDk-s7rAT0bfTvdPA8Z6PRIx-G6wuZr_leZ5l7hErpEiZg==/)
 
-### Pandas
+### Pandas :
 
 Corey Schafer  - [pandas with python](https://youtube.com/playlist?list=PL-osiE80TeTsWmV9i9c58mdDCSskIFdDS)
 
-### Matplotlib 
+### Matplotlib :
 
 Corey Schafer - [python with Matplotlib](https://youtube.com/playlist?list=PL-osiE80TeTvipOqomVEeZ1HRrcEvtZB_)
 
@@ -77,3 +88,63 @@ Corey Schafer - [python with Matplotlib](https://youtube.com/playlist?list=PL-os
 * [geeksforgeeks](https://practice.geeksforgeeks.org/explore?page=1&sortBy=submissions&source=google&medium=cpc&device=c&keyword=geeks%20for%20geek&matchtype=b&campaignid=19552155281&adgroup=145127760237&gclid=CjwKCAjw5pShBhB_EiwAvmnNV2HjjAMYJbF5nv2UwmZ8NoFBpPLRpsxb82Dgm4hsydpz1kmcd60SaxoC69IQAvD_BwE)
 
 * [Kaggle](https://www.kaggle.com/)
+
+---------------------------------------------------------
+
+# Maths & Statistics 📝
+
+### Linear Algebra :
+
+Jon krohn - [complete linear algebra for ML](https://youtube.com/playlist?list=PLRDl2inPrWQW1QSWhBU0ki-jq_uElkh2a)
+
+### Calculus :
+
+free code camp -[complete calculus ](https://youtu.be/HfACrKJ_Y2w)
+
+### statistics & probability :
+
+great learning - [complete stat & prob ](https://youtu.be/Vfo5le26IhY)
+
+### Basics of Information Theory : [Information theory by d2l.ai](https://d2l.ai/chapter_appendix-mathematics-for-deep-learning/information-theory.html)
+
+### Learning Tip 4 💁:
+ Learning frameworks is not a big deal, but the way you use frameworks to analyze data, visualize data and solve problems is what matters. So, I suggest to understand the CRUX of data analysis and data visualization and use the frameworks to build your solution. If you don't know the actual CRUX of data visualization, analysis, then there is no point in learning frameworks. and If you don't know how to work with data, then there is no point in learning ML.
+
+#### Interview prep :
+
+* linear algebra - [interview questions for linear algebra ](https://www.mlstack.cafe/blog/linear-algebra-interview-questions)
+
+* statistics & probability  - [WEB 1](https://towardsdatascience.com/50-statistics-interview-questions-and-answers-for-data-scientists-for-2021-24f886221271) , [WEB 2](https://www.nicksingh.com/posts/40-probability-statistics-data-science-interview-questions-asked-by-fang-wall-street) , [WEB 3 ](https://github.com/kojino/120-Data-Science-Interview-Questions/blob/master/probability.md) , [WEB 4 ](https://towardsdatascience.com/14-probability-problems-for-acing-data-science-interviews-3735025a6425)
+
+----------------------------------------------------
+
+# Data visualisation & Analysis 
+
+Data Analysis with python - 
+
+* [data analysis by free code camp](https://youtu.be/GPVsHOlRBBI)
+
+* [data analysis with python Book](https://www.amazon.com/Python-Data-Analysis-Wrangling-IPython/dp/1491957662) 
+
+* [Head first data analysis ](https://learning.oreilly.com/library/view/head-first-data/9780596806224/)
+
+Data visualisation with python 
+
+*  [data visualisation course by great learning](https://www.mygreatlearning.com/academy/courses/8212360/10900#?utm_source=share_with_friends&gl_source=share_with_friends)
+
+* [Fundamentals of Data Visualization: A Primer on Making Informative and Compelling Figures](https://clauswilke.com/dataviz/)
+
+---------------------------------------------
+
+# SQL 📊
+
+
+* [Edureka complete SQL course ](https://www.youtube.com/live/q_JsgpiuY98?feature=share)
+
+* [SQL for data analysis ](https://learning.oreilly.com/library/view/sql-for-data/9781492088776/)
+
+### Practising SQL 
+
+* [SQL cookbook](https://learning.oreilly.com/library/view/sql-cookbook/0596009763/)
+
+* [Datalemur](https://datalemur.com/)
