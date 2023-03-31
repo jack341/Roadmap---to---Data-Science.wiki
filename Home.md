@@ -148,3 +148,77 @@ Data visualisation with python
 * [SQL cookbook](https://learning.oreilly.com/library/view/sql-cookbook/0596009763/)
 
 * [Datalemur](https://datalemur.com/)
+
+-----------------------------------------------
+
+# Machine learning 
+
+
+* Beginner course  - [ML  beginner course by freecodecamp](https://youtu.be/NWONeJKn6kc)
+
+* Advanced Machine learning - [Columbia university ml advanced ](https://www.edx.org/course/machine-learning-course-v1columbiaxcsmm102x1t2021?utm_campaign=social-sharing-course-page&utm_medium=social&utm_source=email) ( its actually not available for now may be in future It will be available , lets see if its still unavailable I will change the course ) 
+
+#### For projects :
+
+
+* see , projects for ml there are tons of hand - on projects soo just google them and have fun!! doing them .
+
+
+# Deep learning 
+
+
+* Deep learning - [complete deep learning course by great learning ](https://www.mygreatlearning.com/academy/courses/8212360/12395#?utm_source=share_with_friends&gl_source=share_with_friends)
+
+* Deep Learning books - [Deep learning book ](https://www.deeplearningbook.org/) , [Deep learning with python](https://learning.oreilly.com/library/view/deep-learning-with/9781617294433/) , [Deep learning for coders with fastai and PyTorch ](https://learning.oreilly.com/library/view/deep-learning-for/9781492045519/)
+
+* Computer Vision - [Stanford Computer Vision](https://www.youtube.com/playlist?list=PLf7L7Kg8_FNxHATtLwDceyh72QQL9pvpQ)
+
+* Machine Learning Operations - [MadewithML](https://madewithml.com/courses/mlops/)
+
+----------------------------------------------
+
+### Data science projects 📈
+
+ Before starting with any project, I would suggest you to go through [this video](https://youtu.be/c810QTD4XB8), which will help you to understand the process of building a data science project which can help you to land a job.
+
+ We will be publishing a detailed blog and a video which walks you through a procedure to finding and building impactful data science project. It will be out soon, till then we suggest you to go through the following resources for inspiration:-
+
+* [Data science project ideas ](https://github.com/veb-101/Data-Science-Projects)
+
+* [Zen files](https://github.com/zenml-io/zenfiles)
+
+ Taking part in competitions is also a great way to learn and build your portfolio, you can check out the following platforms for competitions:-
+
+* DrivenData
+* Kaggle
+* Analytics Vidhya
+* Zindi
+
+### Guide to data science interviews :
+
+We will be publishing Interviews guide for every topic, but till then you can go through the following resources:-
+
+* [Machine learning Interview questions](https://github.com/khangich/machine-learning-interview)
+
+* [Ace the Data Science Interview](https://www.acethedatascienceinterview.com/)
+
+* [[Deep Learning Interviews: Hundreds of fully solved job interview questions from a wide range of key topics in AI]](https://arxiv.org/pdf/2201.00650.pdf)
+
+* [Eugene Yan's Guides](https://eugeneyan.com/)
+
+* [Machine Learning System Deisng](https://github.com/eugeneyan/applied-ml)
+
+* [Data Scientist Interviews](https://applyingml.com/)
+
+* [Guides by Applying ML](https://applyingml.com/resources/)
+
+
+## Upcoming Topics 📚:
+
+This repository is a work in progress, we will be adding more topics in the future . so until then have fun through learning !! 
+
+---------------------------------------------
+
+### Data science is a good option to choose and work hard for like months so that u will learn all in deatail things in it and u need to also learn additionally how to attend and get hired in interview for a good paying job . Hope the total information in the repository helped you . Thank you ; Mahendra.M
+
+                   
